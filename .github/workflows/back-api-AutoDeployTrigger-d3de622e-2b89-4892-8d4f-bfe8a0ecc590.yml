@@ -41,5 +41,3 @@ jobs:
           containerAppName: back-api
           resourceGroup: rg-ordinario-nube
           imageToBuild: matiasordinario.azurecr.io/back-api:${{ github.sha }}
-
-
