@@ -5,7 +5,7 @@ const PORT = process.env.PORT || 3000;
 
 app.get('/', (req, res) => {
   res.json({
-    mensaje: 'Backend actualizado automaticamente v2',
+    mensaje: 'Tercera actualiazcion de backend v3',
     curso: 'Infraestructura y Cómputo en la Nube',
     hora_servidor: new Date().toISOString()
   });

@@ -1,8 +1,8 @@
 name: Trigger auto deployment for back-api
 
-# When this action will be executed
+
 on:
-  # Automatically trigger it when detected changes in repo
+
   push:
     branches: 
       [ main ]
@@ -10,15 +10,15 @@ on:
     - '**'
     - '.github/workflows/back-api-AutoDeployTrigger-d3de622e-2b89-4892-8d4f-bfe8a0ecc590.yml'
 
-  # Allow manual trigger 
+
   workflow_dispatch:      
 
 jobs:
   build-and-deploy:
     runs-on: ubuntu-latest
     permissions: 
-      id-token: write #This is required for requesting the OIDC JWT Token
-      contents: read #Required when GH token is used to authenticate with private repo
+      id-token: write
+      contents: read 
 
     steps:
       - name: Checkout to the branch
